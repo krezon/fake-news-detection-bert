@@ -1,0 +1,16 @@
+# Virtual env
+venv/
+venv310/
+
+# Dataset (istersen açık bırakabiliriz ama büyükse kapat)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

@@ -1,0 +1,18 @@
+# Core
+numpy==1.24.3
+pandas==2.3.3
+scikit-learn==1.7.2
+
+# TensorFlow GPU
+tensorflow==2.13.0
+tensorflow-text==2.13.0
+
+# NLP
+transformers==4.36.2
+sentencepiece==0.1.99
+
+# App
+streamlit==1.32.2
+
+# Utils
+protobuf==4.25.8

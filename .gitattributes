@@ -1,0 +1,4 @@
+notebooks/saved_models/** filter=lfs diff=lfs merge=lfs -text
+*.pb filter=lfs diff=lfs merge=lfs -text
+models/bert_streamlit/variables/* filter=lfs diff=lfs merge=lfs -text
+models/bert_streamlit/** filter=lfs diff=lfs merge=lfs -text
